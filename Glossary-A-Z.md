@@ -2,7 +2,8 @@
 | Acronym | Term                          | Definition                                                                                                                                 |
 |---------|-------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
 |         | Acquirer                      | The third party that decides chargeback outcomes, facilitating communication between Avis, the customer, and the bank.                     |
-|         | [[American Express Chargeback Codes]]       |   
+|         | [[American Express Chargeback Codes]]       |
+|         | [[MasterCard Chargeback Codes]]       |  
 | ARN     | Acquirer Rental Number        |                                                                                                                                            |
 | ATS     | American Traffic Solutions    |                                                                                                                                            |
 |         | Cardholder                    | The customer who requests a chargeback with their bank (issuer).                                                                           |
