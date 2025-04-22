@@ -16,7 +16,8 @@
 | HTA     | [Highway Toll Administration](https://www.htallc.com/invoice/search)   |                                                                                                                                            |
 |         | Invoices                      | Summary of monthly transactions sent by the bank to the account holder.                                                                    |
 |         | [[Issuer]]                        | The bank that initiates chargeback requests to the Acquirer (e.g., VISA, AMEX).                                                            |
-|         | [[Merchant]]                      | Avis, responsible for investigating charge validity.                                                                                       |
+|         | [[Merchant]]                      | Avis, responsible for investigating charge validity.    
+|         | [[Phishing]]                 | **Phishing** is a cybercrime where attackers impersonate legitimate entities (e.g., Avis, banks)                                                                                      |
 | RAN     | Rental Agreement Number       |                                                                                                                                            |
 |         | Retrieval                     | Review of credit card transaction paperwork, initiated by the bank or cardholder for unrecognized transactions or fraud suspicion.         |
 |         | Trabo                         |
