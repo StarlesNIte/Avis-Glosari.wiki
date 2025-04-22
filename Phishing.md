@@ -23,12 +23,3 @@ You can see that at ClientLine it shows an authorized transaction, but then with
 | **Vishing**        | Spoofed calls claiming refunds       | "Call 1-800-AVIS to resolve overcharge" |  
 
 ---
-
----
-
-## 🛡️ Prevention Strategies  
-### **For Employees**:  
-1. **Email Filtering**:  
-   ```bash  
-   # Example SPF/DKIM check  
-   dig TXT example.com | grep "v=spf1"  
