@@ -1,29 +1,8 @@
 # 📖 Glossary Wiki 
 
-Welcome to the **Technical Glossary**! This wiki is a shared resource for our Avis - Conduent team.  
+Welcome to the **Technical Glossary**! This wiki is a shared resource for our Avis - Conduent team.
 
 ## 🔍 Quick Navigation
 - [[Getting Started]]
 - [[Glossary A-Z]]
-- [[Contribution Guidelines]]
 
-## 🚀 Featured Terms
-| Acronym | Term                          | Definition                                                                                                                                 |
-|---------|-------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
-|         | Acquirer                      | The third party that decides chargeback outcomes, facilitating communication between Avis, the customer, and the bank.                     |
-| ARN     | Acquirer Rental Number        |                                                                                                                                            |
-| ATS     | American Traffic Solutions    |                                                                                                                                            |
-|         | Cardholder                    | The customer who requests a chargeback with their bank (issuer).                                                                           |
-|         | Chargeback                    | When a cardholder disputes a charge with their financial institution.                                                                      |
-| DMP     | [Damage Management Portal](https://bpmuat.avisbudget.com/iDMPortalECB/)      | Portal for managing damage claims (includes reference to Picture 26533354).                                                                |
-|         | Facsimile                     | The final receipt.                                                                                                                         |
-|         | Filenet                       |                                                                                                                                            |
-|         | Fraud                         | Deceptive actions for unfair gain (e.g., unauthorized credit card use).                                                                    |
-| HTA     | Highway Toll Administration   |                                                                                                                                            |
-|         | Invoices                      | Summary of monthly transactions sent by the bank to the account holder.                                                                    |
-|         | Issuer                        | The bank that initiates chargeback requests to the Acquirer (e.g., VISA, AMEX).                                                            |
-|         | Merchant                      | Avis, responsible for investigating charge validity.                                                                                       |
-| RAN     | Rental Agreement Number       |                                                                                                                                            |
-|         | Retrieval                     | Review of credit card transaction paperwork, initiated by the bank or cardholder for unrecognized transactions or fraud suspicion.         |
-|         | Trabo                         |                                                                                                                                            |
-|         | Watson                        |                                                                                                                                            |
