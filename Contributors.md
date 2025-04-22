@@ -6,6 +6,6 @@
 
 | Nombre           | Rol                  | Contacto               |  
 |------------------|----------------------|------------------------|  
-| 🧑 Eric Campos   | Technical Writer     | `ecampos@example.com`  |  
-| 👩 Marjorie Alvarez | Editor              | `malvarez@example.com` |  
-| 👨 Luis Pineda   | Director         | `lpineda@example.com`  |  
+| 🧑 Eric Campos   | Technical Writer     | `eric.campos@conduent.com`  |  
+| 👩 Marjorie Alvarez | Editor              | `Marjorie.Alvarez@conduent.com` |  
+| 👨 Luis Pineda   | Director         | `luis.pineda@conduent.com`  |  
