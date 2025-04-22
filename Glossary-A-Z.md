@@ -10,7 +10,7 @@
 |         | Facsimile                     | The final receipt.                                                                                                                         |
 |         | Filenet                       |                                                                                                                                            |
 |         | Fraud                         | Deceptive actions for unfair gain (e.g., unauthorized credit card use).                                                                    |
-| HTA     | Highway Toll Administration   |                                                                                                                                            |
+| HTA     | [Highway Toll Administration](https://www.htallc.com/invoice/search)   |                                                                                                                                            |
 |         | Invoices                      | Summary of monthly transactions sent by the bank to the account holder.                                                                    |
 |         | Issuer                        | The bank that initiates chargeback requests to the Acquirer (e.g., VISA, AMEX).                                                            |
 |         | Merchant                      | Avis, responsible for investigating charge validity.                                                                                       |
