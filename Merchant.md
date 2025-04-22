@@ -62,4 +62,4 @@ A **merchant** is the entity (e.g., **Avis**) that:
 - [[PCI DSS Compliance]]  
 
 ![Role](https://img.shields.io/badge/Critical_For-Chargebacks-red)  
-*Last updated: {{date}}*  
+*Last updated: April 22, 2025*  
