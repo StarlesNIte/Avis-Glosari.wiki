@@ -8,4 +8,4 @@
 |------------------|----------------------|------------------------|  
 | 🧑 Eric Campos   | Technical Writer     | `ecampos@example.com`  |  
 | 👩 Marjorie Alvarez | Editor              | `malvarez@example.com` |  
-| 👨 Luis Pineda   | Investigador         | `lpineda@example.com`  |  
+| 👨 Luis Pineda   | Director         | `lpineda@example.com`  |  
