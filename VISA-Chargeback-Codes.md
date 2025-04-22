@@ -40,7 +40,7 @@ Timeframes range from **30 to 120 days** based on code type.
 | Code   | Description                  | Timeframe | Key Evidence Required |  
 |--------|------------------------------|-----------|-----------------------|  
 | **13.1** | Services Not Rendered       | 120 days  | Delivery confirmation |  
-| **13.3** | Defective Product           | 90 days   | Damage reports ([[DMP]]) |  
+
 
 ---
 
