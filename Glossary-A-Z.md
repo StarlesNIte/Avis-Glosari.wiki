@@ -6,7 +6,7 @@
 |         | [[MasterCard Chargeback Codes]]       |  
 | ARN     | Acquirer Rental Number        |                                                                                                                                            |
 | ATS     | American Traffic Solutions    |                                                                                                                                            |
-|         | Cardholder                    | The customer who requests a chargeback with their bank (issuer).                                                                           |
+|         | [[Cardholder]]                    | The customer who requests a chargeback with their bank (issuer).                                                                           |
 |         | [[Chargeback]]                    | When a cardholder disputes a charge with their financial institution.                                                                      |
 | DMP     | [Damage Management Portal](https://bpmuat.avisbudget.com/iDMPortalECB/)      | Portal for managing damage claims (includes reference to Picture 26533354).                                                                |
 |         | [[EMV Cryptogram]]                 | An **EMV cryptogram** is a dynamic security code generated.  
