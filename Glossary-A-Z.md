@@ -18,5 +18,6 @@
 |         | Merchant                      | Avis, responsible for investigating charge validity.                                                                                       |
 | RAN     | Rental Agreement Number       |                                                                                                                                            |
 |         | Retrieval                     | Review of credit card transaction paperwork, initiated by the bank or cardholder for unrecognized transactions or fraud suspicion.         |
-|         | Trabo                         |                                                                                                                                            |
+|         | Trabo                         |
+|         | [[VISA Chargeback Codes]]       |                                                                                                                                             |
 |         | Watson                        |                                                                                                                                            |
