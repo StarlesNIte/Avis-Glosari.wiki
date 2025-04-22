@@ -31,6 +31,4 @@ An **EMV cryptogram** is a dynamic security code generated during chip card tran
   "Validation": "Issuer's cryptographic keys",
   "Required_for": ["Chip&PIN", "Contactless > $100"]
 }
-***
 
-***
