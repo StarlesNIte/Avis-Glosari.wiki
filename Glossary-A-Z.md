@@ -9,6 +9,7 @@
 |         | Cardholder                    | The customer who requests a chargeback with their bank (issuer).                                                                           |
 |         | Chargeback                    | When a cardholder disputes a charge with their financial institution.                                                                      |
 | DMP     | [Damage Management Portal](https://bpmuat.avisbudget.com/iDMPortalECB/)      | Portal for managing damage claims (includes reference to Picture 26533354).                                                                |
+|         | [[EMV Cryptogram]]                 | n **EMV cryptogram** is a dynamic security code generated.  
 |         | [[Facsimile]]                 | The final receipt.                                                                                                                         |
 |         | Filenet                       |                                                                                                                                            |
 |         | Fraud                         | Deceptive actions for unfair gain (e.g., unauthorized credit card use).                                                                    |
