@@ -10,5 +10,5 @@ Welcome to the **Technical Glossary**! This wiki is a shared resource for our Av
 ## 🚀 Featured Terms
 | Term          | Definition                          | Category       |
 |---------------|-------------------------------------|----------------|
-| API           | Application Programming Interface. | Development    |
+| DMP           | Damage management portal. | Development    |
 | DevOps        | Combines software development and IT operations. | Processes |
