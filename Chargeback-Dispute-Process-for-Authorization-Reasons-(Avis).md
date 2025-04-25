@@ -8,3 +8,4 @@ A **authorization** needs to be addressed by providing the authorization number 
 
 
 ## Process Flow
+![Flowchart](https://github.com/StarlesNIte/Avis-Glosari/blob/main/DMP%20-%20Authorization%20Chargeback%20Process%20flowchart.png)
