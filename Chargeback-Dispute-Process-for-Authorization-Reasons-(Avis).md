@@ -3,5 +3,8 @@
 **Purpose**: Document the workflow for disputing chargebacks related to authorization issues (e.g., declined auth, insufficient funds, or invalid auth codes).
 
 ---
+## 📖 Definition  
+A **authorization** needs to be addressed by providing the authorization number and the correct amount, although we can also dispute by providing a credit issued by us with their ARN, date and amount.  
+
 
 ## Process Flow
