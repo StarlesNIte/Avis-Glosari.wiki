@@ -7,7 +7,8 @@
 | ARN     | Acquirer Rental Number        |                                                                                                                                            |
 | ATS     | American Traffic Solutions    |                                                                                                                                            |
 |         | [[Cardholder]]                    | The customer who requests a chargeback with their bank (issuer).                                                                           |
-|         | [[Chargeback]]                    | When a cardholder disputes a charge with their financial institution.                                                                      |
+|         | [[Chargeback]]                    | When a cardholder disputes a charge with their financial institution.
+|         | [[Chargeback Dispute Process for Authorization Reasons (Avis)]]                    | When a cardholder disputes a charge with their financial institution due to the lack of authorization to charge them for a certain amount.                                                                      |
 | DMP     | [Damage Management Portal](https://bpmuat.avisbudget.com/iDMPortalECB/)      | Portal for managing damage claims (includes reference to Picture 26533354).                                                                |
 |         | [[EMV Cryptogram]]                 | An **EMV cryptogram** is a dynamic security code generated.  
 |         | [[Facsimile]]                 | The final receipt.                                                                                                                         |
